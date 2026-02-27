@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Ribeiro | Desenvolvedor Front-End</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Daniel Ribeiro</h1>
+    <p>Desenvolvedor Front-End | JavaScript • HTML • CSS</p>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="content-grid">
+
+        <!-- HABILIDADES -->
+        <section>
+          <h2>Habilidades</h2>
+
+          <div class="tabs">
+            <span class="tab" data-tab="html">HTML</span>
+            <span class="tab" data-tab="css">CSS</span>
+            <span class="tab" data-tab="js">JavaScript</span>
+          </div>
+
+          <div class="tab-wrapper">
+            <div class="tab-content" id="html">
+              <p>Estruturação semântica de páginas web modernas.</p>
+            </div>
+
+            <div class="tab-content" id="css">
+              <p>Estilização avançada, responsividade e animações.</p>
+            </div>
+
+            <div class="tab-content" id="js">
+              <p>Interatividade, manipulação do DOM e lógica de aplicação.</p>
+            </div>
+          </div>
+
+          <button id="openModal">Entre em contato</button>
+        </section>
+
+        <!-- PROJETOS -->
+        <section id="projects">
+          <h2>Projetos</h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <h3>Portfólio Pessoal</h3>
+              <p>Site responsivo desenvolvido com HTML, CSS e JavaScript.</p>
+              <div class="tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SOBRE MIM -->
+        <section>
+          <h2>Sobre mim</h2>
+          <p>
+            Profissional de Tecnologia com experiência como Analista de Suporte Técnico em ambientes corporativos, atuando no atendimento a usuários, diagnóstico e resolução de incidentes em hardware, software e sistemas operacionais, além de instalação, configuração e atualização de sistemas, manutenção preventiva e 
+            corretiva e controle de chamados conforme SLA.
+          </p>
+
+          <p>
+            Formado em Análise e Desenvolvimento de Sistemas, com conhecimentos
+            em HTML, CSS, JavaScript, POO, Git, GitHub e fundamentos de Cloud (AWS).
+          </p>
+
+          <p>
+            Profissional organizado, comprometido e colaborativo, com facilidade para aprender novas tecnologias e atuar em equipe. Busco uma oportunidade como Desenvolvedor Front-End Júnior, onde eu possa aplicar meus conhecimentos técnicos, contribuir com 
+            interfaces modernas e funcionais e evoluir continuamente na área de desenvolvimento
+          </p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 - Daniel Ribeiro | Todos os direitos reservados
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <h3>Contato</h3>
+
+      <p>
+        Email: <span id="emailText">ribeirodanielrichar4@gmail.com</span>
+        <button class="copy-btn" data-copy="emailText">Copiar</button>
+      </p>
+
+      <p>
+        LinkedIn:
+        <span id="linkedinText">linkedin.com/in/drichardz13</span>
+        <button class="copy-btn" data-copy="linkedinText">Copiar</button>
+      </p>
+
+      <button id="closeModal">Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
